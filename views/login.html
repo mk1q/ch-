@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Đăng nhập</title>
+  <style>
+    body { font-family: system-ui; display:flex; min-height:100vh; align-items:center; justify-content:center; }
+    form { width: 320px; padding: 20px; border: 1px solid #ddd; border-radius: 12px; }
+    input, button { width: 100%; padding: 10px; margin-top: 10px; }
+    button { cursor:pointer; }
+    .hint { font-size: 13px; color:#555; margin-top:10px; }
+  </style>
+</head>
+<body>
+  <form method="POST" action="/login">
+    <h2>Đăng nhập</h2>
+    <input name="username" placeholder="Tài khoản" required />
+    <input name="password" type="password" placeholder="Mật khẩu" required />
+    <button type="submit">Đăng nhập</button>
+    <div class="hint">User mẫu: <b>admin</b> / <b>123456</b></div>
+  </form>
+</body>
+</html>
